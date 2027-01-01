@@ -1,21 +1,21 @@
-![ClipIt! – your last minutes, saved with one key](images/banner.png)
+![ClipReplay – your last minutes, saved with one key](images/banner.png)
 
-A lightweight replay buffer for Windows 10 and 11 (64-bit). ClipIt! sits in the tray, notices when you start a game and keeps the last seconds or minutes in memory. Something great just happened? Press **F9** and it is a clip.
+A lightweight replay buffer for Windows 10 and 11 (64-bit). ClipReplay sits in the tray, notices when you start a game and keeps the last seconds or minutes in memory. Something great just happened? Press **F9** and it is a clip.
 
-<p align="center"><a href="https://github.com/Syntcs/ClipIt/releases/latest/download/ClipIt.exe"><img src="images/download.png" width="440" alt="Download ClipIt.exe for Windows 10 and 11"></a></p>
+<p align="center"><a href="https://github.com/Syntcs/ClipReplay/releases/latest/download/ClipReplay.exe"><img src="images/download.png" width="440" alt="Download ClipReplay.exe for Windows 10 and 11"></a></p>
 
-<p align="center">🇩🇪 Lieber auf Deutsch? <a href="https://github.com/Syntcs/ClipIt/releases/latest/download/ClipIt_German.exe"><b>ClipIt_German.exe</b></a> ist dasselbe Programm mit deutscher Oberfläche.</p>
+<p align="center">🇩🇪 Lieber auf Deutsch? <a href="https://github.com/Syntcs/ClipReplay/releases/latest/download/ClipReplay_German.exe"><b>ClipReplay_German.exe</b></a> ist dasselbe Programm mit deutscher Oberfläche.</p>
 
 ![Clips page with thumbnails, a tab for every game and the storage bar](images/gallery.png)
 
 ## Setup
 
-1. Put `ClipIt.exe` in a folder of its own and start it. There is nothing to install and no account.
+1. Put `ClipReplay.exe` in a folder of its own and start it. There is nothing to install and no account.
 2. Windows may show a warning on first start because the file is not signed. Click "More info", then "Run anyway".
 3. Start your game. A small banner tells you that it is being recorded.
 4. Press **F9** to save a clip or **F10** for a screenshot. Length, keys and folder are under *Settings → Clips & buffer*.
 
-Closing the window leaves ClipIt! running in the tray. *Settings → Overlay & startup → Autostart* starts it together with Windows.
+Closing the window leaves ClipReplay running in the tray. *Settings → Overlay & startup → Autostart* starts it together with Windows.
 
 ## Features
 
@@ -81,21 +81,21 @@ Measured on an RTX 4070 with 20 CPU threads, recording 2560 × 1440 at 60 FPS an
 
 ## Games and anti-cheat
 
-ClipIt! does not inject anything into a game, does not hook it and does not read its memory. It records the monitor through Windows (Desktop Duplication) and the sound through the Windows audio interface, and the banner is an ordinary window. Only the makers of anti-cheat software can give a guarantee, though, so please follow the rules of your game.
+ClipReplay does not inject anything into a game, does not hook it and does not read its memory. It records the monitor through Windows (Desktop Duplication) and the sound through the Windows audio interface, and the banner is an ordinary window. Only the makers of anti-cheat software can give a guarantee, though, so please follow the rules of your game.
 
 ## Privacy
 
-Everything stays on your PC. ClipIt! contains no code for network connections: no account, no upload, no statistics. Note that it records the whole monitor the game is on, including anything that pops up over it.
+Everything stays on your PC. ClipReplay contains no code for network connections: no account, no upload, no statistics. Note that it records the whole monitor the game is on, including anything that pops up over it.
 
-- Clips: `Videos\ClipIt\<game>`, or the folder you choose
-- Settings: `%APPDATA%\ClipIt\settings.ini`
-- Log: `%LOCALAPPDATA%\ClipIt\clipit.log`
+- Clips: `Videos\ClipReplay\<game>`, or the folder you choose
+- Settings: `%APPDATA%\ClipReplay\settings.ini`
+- Log: `%LOCALAPPDATA%\ClipReplay\clipreplay.log`
 
-To remove ClipIt!, turn off Autostart, choose *Exit* in the tray menu and delete the file and these folders.
+To remove ClipReplay, turn off Autostart, choose *Exit* in the tray menu and delete the file and these folders.
 
 ## Good to know
 
-- You need a graphics card with a hardware encoder (NVIDIA NVENC, AMD AMF or Intel Quick Sync). ClipIt! has been tested on NVIDIA. If something does not work on AMD or Intel, please open an [issue](https://github.com/Syntcs/ClipIt/issues).
+- You need a graphics card with a hardware encoder (NVIDIA NVENC, AMD AMF or Intel Quick Sync). ClipReplay has been tested on NVIDIA. If something does not work on AMD or Intel, please open an [issue](https://github.com/Syntcs/ClipReplay/issues).
 - Recording only the game's sound needs Windows 11. On Windows 10 the game track contains everything you hear and the voice track stays silent.
 - HDR desktops are not supported yet, and the mouse pointer is not recorded.
 - In true exclusive full screen the banner cannot be seen. Recording and hotkeys still work.
@@ -105,13 +105,16 @@ To remove ClipIt!, turn off Autostart, choose *Exit* in the tray menu and delete
 
 | File | |
 |---|---|
-| `ClipIt.exe` | `a87f3eef3e85c8976c083c38be84447721627ca3f269aa08521ce08ae294fdfa` |
-| `ClipIt_German.exe` | `f0a3217c682e2b6f797ac4ee84fb8eabbdbdfbec96446b0ab973564d8cba6dd1` |
+| `ClipReplay.exe` | `0fa708248a35604c4ad0e7a08105ec6077c00e9cf0744a756e2ab5dcfc4775dc` |
+| `ClipReplay_German.exe` | `2b06e558bf080aaf3c35dfff5a9cc49b858451e69627967e068586084d389a53` |
 
 ## Notes
 
+- **Ask before you record voices.** Clips can contain your friends' voice chat. In Germany and many other countries you need their consent to record it, not only to upload it. If someone does not agree, turn off *Track 2 · Voice* and *Mix track* under *Settings → Audio* (on Windows 10 also *Track 1 · Game*, because it contains everything you hear there).
+- Only share clips you have the rights to. Game music and other players' names can matter too.
+- ClipReplay is free and comes as it is, without any warranty.
 - The games in the pictures are made up.
-- This is a private hobby project. It is not affiliated with Discord, NVIDIA, AMD, Intel or any game.
+- This is a private hobby project. It is not affiliated with Discord, TeamSpeak, TikTok, YouTube, Instagram, NVIDIA, AMD, Intel, Microsoft or any game. All names belong to their owners.
 
 <br>
 
